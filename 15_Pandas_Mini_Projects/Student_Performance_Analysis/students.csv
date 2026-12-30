@@ -1,0 +1,18 @@
+Student_ID,Student_Name,Gender,Department,Subject,Marks,Attendance
+S01,Aarav,Male,Computer Science,Python,88,92
+S02,Diya,Female,Computer Science,Python,95,96
+S03,Kabir,Male,Electronics,Circuits,35,68
+S04,Meera,Female,Mechanical,Thermodynamics,72,81
+S05,Rohan,Male,computer science ,Python,,74
+S06,Ananya,Female,Electronics,Circuits,81,89
+S07,Vivaan,Male,Mechanical,Thermodynamics,29,60
+S08,Isha,Female,Computer Science,Python,67,
+S09,Arjun,Male,ELECTRONICS,Circuits,58,77
+S10,Sara,Female,Mechanical,Thermodynamics,90,94
+S11,Kamal,Male,Computer Science,Python,76,85
+S12,Priya,Female,Electronics,Circuits,44,72
+S13,Rahul,Male,Mechanical,Thermodynamics,63,79
+S14,Nisha,Female,Computer Science,Python,39,83
+S15,Arun,Male,Electronics,Circuits,92,98
+S16,Kavya,Female,Mechanical,Thermodynamics,55,70
+S02,Diya,Female,Computer Science,Python,95,96
